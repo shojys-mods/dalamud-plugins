@@ -2,5 +2,9 @@
   {
     "repo": "shojys-mods/harvester",
     "icon": "src/Harvester/images/icon.png"
+  },
+  {
+    "repo": "shojys-mods/unified-hotbars",
+    "icon": "src/UnifiedHotbars/images/icon.png"
   }
 ]

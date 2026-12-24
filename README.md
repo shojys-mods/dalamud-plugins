@@ -20,6 +20,7 @@ These plugins are not reviewed by the Dalamud team. Please report problems on th
 | Plugin | What it does |
 |---|---|
 | [Harvester](https://github.com/shojys-mods/harvester) | Plans gathering rotations, and performs them when asked. |
+| [Unified Hotbars](https://github.com/shojys-mods/unified-hotbars) | Keeps hotbars in step between your characters. |
 
 ## Maintaining
 
