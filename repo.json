@@ -4,7 +4,7 @@
     "Name": "Harvester",
     "InternalName": "Harvester",
     "AssemblyVersion": "0.1.0.0",
-    "Description": "Works out the best use of your GP at mining and botany nodes, for ordinary items and collectables. Turn on automatic mode for a group of nodes and choose which items you want, hidden ones included, and Harvester gathers them for you. A small menu beside the gathering window shows what comes next and lets you stop at any time.",
+    "Description": "Works out the best use of your GP at mining and botany nodes, for ordinary items and collectables. Also adds gather points to the map.",
     "ApplicableVersion": "any",
     "Tags": [
       "gathering",
@@ -19,7 +19,7 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Plan gathering rotations, and let them run themselves.",
+    "Punchline": "Makes gathering a little easier",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/shojys-mods/harvester",
     "IconUrl": "https://raw.githubusercontent.com/shojys-mods/harvester/v0.1.0/src/Harvester/images/icon.png",
