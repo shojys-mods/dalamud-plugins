@@ -31,3 +31,7 @@ These plugins are not reviewed by the Dalamud team. Please report problems on th
   release must have `latest.zip` and the plugin's manifest (the only `.json` file) attached.
 - **Never rename or move this repository, its `main` branch or `repo.json`.** Dalamud ties each installed plugin to the
   exact address, so anyone who has one would stop getting updates.
+
+## Licence
+
+[MIT](LICENSE). Each plugin has its own licence, in its own repository.
