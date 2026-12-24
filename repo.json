@@ -3,7 +3,7 @@
     "Author": "Shojy",
     "Name": "Harvester",
     "InternalName": "Harvester",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "Works out the best use of your GP at mining and botany nodes, for ordinary items and collectables. Also adds gather points to the map.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,10 +22,10 @@
     "Punchline": "Makes gathering a little easier",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/shojys-mods/harvester",
-    "IconUrl": "https://raw.githubusercontent.com/shojys-mods/harvester/v0.1.0/src/Harvester/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/shojys-mods/harvester/releases/download/v0.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/shojys-mods/harvester/releases/download/v0.1.0/latest.zip",
-    "LastUpdate": 1798116133,
-    "Changelog": "New\n\n- Add rotation planners and item selection\n- Add plugin icon\n- Add node menu, settings and automatic gathering\n- Add node positions and map marker rules\n- Show gathering nodes on the game's map\n\nFixed\n\n- Find the least GP a rotation needs exactly\n- Take turns by node instead of by attempt"
+    "IconUrl": "https://raw.githubusercontent.com/shojys-mods/harvester/v0.1.1/src/Harvester/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/shojys-mods/harvester/releases/download/v0.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/shojys-mods/harvester/releases/download/v0.1.1/latest.zip",
+    "LastUpdate": 1798118613,
+    "Changelog": "Fixed\n\n- Include the licences in the download"
   }
 ]
